@@ -1,0 +1,17 @@
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\bin\Debug\net9.0\Infrastructure.deps.json
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\bin\Debug\net9.0\Infrastructure.dll
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\bin\Debug\net9.0\Infrastructure.pdb
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\bin\Debug\net9.0\Application.dll
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\bin\Debug\net9.0\Domain.dll
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\bin\Debug\net9.0\Application.pdb
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\bin\Debug\net9.0\Domain.pdb
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\obj\Debug\net9.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\obj\Debug\net9.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\obj\Debug\net9.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\obj\Debug\net9.0\Infrastructure.AssemblyInfo.cs
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\obj\Debug\net9.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\obj\Debug\net9.0\Infrastr.15EFFBFE.Up2Date
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\obj\Debug\net9.0\Infrastructure.dll
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\obj\Debug\net9.0\refint\Infrastructure.dll
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\obj\Debug\net9.0\Infrastructure.pdb
+C:\Proyectos\RetoTecnicoMetrica\backend\Infrastructure\obj\Debug\net9.0\ref\Infrastructure.dll

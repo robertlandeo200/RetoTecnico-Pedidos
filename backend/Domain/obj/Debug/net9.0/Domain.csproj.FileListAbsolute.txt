@@ -1,0 +1,11 @@
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\bin\Debug\net9.0\Domain.dll
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\bin\Debug\net9.0\Domain.pdb
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\obj\Debug\net9.0\Domain.dll
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\obj\Debug\net9.0\Domain.pdb
+C:\Proyectos\RetoTecnicoMetrica\backend\Domain\obj\Debug\net9.0\ref\Domain.dll

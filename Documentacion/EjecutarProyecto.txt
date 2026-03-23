@@ -1,0 +1,6 @@
+-- Instrucciones para Ejecutar el proyecto
+Backend:
+Abrir el proyecto en Visual Code y ejecutar en el terminal dotnet run
+
+Frontend:
+Abrir el proyecto en Visual Code y ejecutar en el terminal npm start
